@@ -12,4 +12,12 @@ Odfoť pokladničný bloček, skontroluj položky a ulož nákup. Výdavky si m�
 
 Pri spustení s internetovým pripojením môže aplikácia vyhľadať nové vydanie. Pred odinštalovaním si vytvor lokálnu zálohu vrátane fotografií v časti **Zálohovanie a export**.
 
+## Podmienky používania a zákaz predaja
+
+Aplikáciu Moje bločky môžeš bezplatne používať na vlastné účely a zdieľať oficiálny odkaz na jej stiahnutie.
+
+**Bez predchádzajúceho písomného súhlasu držiteľa práv je zakázané aplikáciu predávať, šíriť za poplatok alebo inak komerčne distribuovať, pokiaľ zákon neustanovuje inak.**
+
+Licencie súčastí tretích strán zostávajú v platnosti.
+
 [Všetky vydania](https://github.com/robusssss/moje-blocky/releases) · RM Apps
