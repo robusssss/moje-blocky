@@ -14,9 +14,7 @@ Pri spustení s internetovým pripojením môže aplikácia vyhľadať nové vyd
 
 ## Podmienky používania a zákaz predaja
 
-Aplikáciu Moje bločky môžeš bezplatne používať na vlastné účely a zdieľať oficiálny odkaz na jej stiahnutie.
-
-**Bez predchádzajúceho písomného súhlasu držiteľa práv je zakázané aplikáciu predávať, šíriť za poplatok alebo inak komerčne distribuovať, pokiaľ zákon neustanovuje inak.**
+Všetky aplikácie publikované pod značkou RM Apps sú určené na bezplatné používanie. Ich predaj, platená distribúcia a ďalšie komerčné šírenie bez predchádzajúceho písomného súhlasu držiteľa práv sú zakázané, pokiaľ zákon neustanovuje inak.
 
 Licencie súčastí tretích strán zostávajú v platnosti.
 
